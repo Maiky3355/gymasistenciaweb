@@ -1,0 +1,12 @@
+Colocá aquí tus archivos de assets/img/:
+- favicon-32.png
+- icon-192.png
+- icon-512.png
+- screen-clases.jpg
+- screen-colores.png
+- screen-inicio.jpg
+- screen-nutricionista.jpg
+- screen-planes-mp.jpg
+- screen-reservas-qr.png
+- screen-rutina.png
+- screen-semanal.png

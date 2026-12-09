@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GymAsistencia — Software SaaS para Gimnasios</title>
+  <meta name="description" content="Plataforma SaaS para gimnasios: reserva de clases, check-in por QR, rutinas, nutricionista, cobros con Mercado Pago y panel de administración." />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/img/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="bg-dark text-white py-2 small">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <div class="d-flex align-items-center gap-2">
+        <i class="bi bi-palette-fill"></i>
+        <span>Probá el color de la interfaz en vivo:</span>
+        <strong class="active-theme-name">Violeta</strong>
+      </div>
+      <div id="headerThemeSwatches" class="d-flex flex-wrap gap-1"></div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-gym sticky-top py-3">
+    <div class="container">
+      <a class="brand-mark" href="#">
+        <span class="brand-badge"><img class="brand-icon-img" src="assets/img/icon-512.png" alt="GymAsistencia"></span>
+        <span>GymAsistencia</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navGym" aria-controls="navGym" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navGym">
+        <ul class="navbar-nav mx-auto gap-lg-2 my-2 my-lg-0 fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="#soluciones">Soluciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vista-socio">Vista Socio y Admin</a></li>
+          <li class="nav-item"><a class="nav-link" href="#personalizacion">Calculador y Colores</a></li>
+          <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+          <a href="#planes" class="btn btn-gym-outline btn-sm py-2 px-3">Ver planes</a>
+          <a data-wa-link data-wa-msg="Hola! Quiero pedir una demo de GymAsistencia para mi gimnasio." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm py-2 px-3">
+            <i class="bi bi-whatsapp me-1"></i> WhatsApp 11 2527-5189
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="hero-pill">
+            <i class="bi bi-lightning-charge-fill"></i>
+            <span>SaaS integral para gimnasios · Vista Socio + Gestión Admin</span>
+          </div>
+          <h1 class="hero-title mb-3">
+            Todo tu gimnasio ordenado: <span class="highlight">clases, rutinas, nutrición y cobros</span> en un solo lugar.
+          </h1>
+          <p class="lead text-secondary mb-4">
+            GymAsistencia facilita el día a día de tus socios y de tu equipo administrativo: reservas con control de cupos, check-in por QR, asignación de rutinas, planes nutricionales y renovación de cuotas con <strong>Mercado Pago</strong>.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a data-wa-link target="_blank" rel="noopener noreferrer" class="btn btn-gym-primary">
+              <i class="bi bi-whatsapp me-2"></i> Hablar por WhatsApp
+            </a>
+            <a href="#vista-socio" class="btn btn-gym-outline">
+              <i class="bi bi-phone me-2"></i> Ver pantallas reales
+            </a>
+          </div>
+
+          <div class="row g-3 pt-2 border-top">
+            <div class="col-sm-4">
+              <div class="fw-bold text-dark"><i class="bi bi-qr-code-scan me-1" style="color:var(--gym-primary)"></i> Check-in ágil</div>
+              <div class="small text-muted">QR o código directo y control de asistencia</div>
+            </div>
+            <div class="col-sm-4">
+              <div class="fw-bold text-dark"><i class="bi bi-credit-card-2-front me-1" style="color:var(--gym-primary)"></i> Mercado Pago</div>
+              <div class="small text-muted">Adelanto de cuotas y renovación simple</div>
+            </div>
+            <div class="col-sm-4">
+              <div class="fw-bold text-dark"><i class="bi bi-shield-check me-1" style="color:var(--gym-primary)"></i> Panel Admin</div>
+              <div class="small text-muted">Gestión completa de socios, clases y planes</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img src="assets/img/screen-inicio.jpg" alt="Pantalla principal de GymAsistencia" />
+            </div>
+          </div>
+          <div class="text-center mt-3 small text-muted">
+            Vista real del socio en <strong>GymAsistencia</strong> (Inicio, Reservas, Check-in, Rutina y Membresía).
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="soluciones" class="py-5">
+    <div class="container py-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+        <div class="section-kicker">Soluciones para tu gimnasio</div>
+        <h2 class="section-title h2 mb-2">Pensado para el socio y respaldado por tu administración</h2>
+        <p class="text-muted mb-0">
+          Las capturas muestran la experiencia del socio en la app; detrás, el administrador gestiona salones, horarios, cupos, rutinas, nutrición, membresías y mucho más.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="gym-card">
+            <div class="icon-box"><i class="bi bi-calendar2-check"></i></div>
+            <h3 class="h5 fw-bold">Reservas de Clases y Grilla Semanal</h3>
+            <p class="text-muted small mb-0">
+              Tus socios consultan la programación semanal por salón (Jumping, Bici, Crossfit, Boxeo, Funcional, Pilates, etc.), reservan con un toque, ven lugares libres y quiénes asisten.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="gym-card">
+            <div class="icon-box"><i class="bi bi-qr-code"></i></div>
+            <h3 class="h5 fw-bold">Check-in y Control de Asistencia</h3>
+            <p class="text-muted small mb-0">
+              Confirmación de presencia escaneando QR o ingresando el código, con registro claro de presencias del día, reservas activas y cancelaciones ágiles.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="gym-card">
+            <div class="icon-box"><i class="bi bi-person-arms-up"></i></div>
+            <h3 class="h5 fw-bold">Asignación de Rutinas</h3>
+            <p class="text-muted small mb-0">
+              Entregá rutinas organizadas por día, con ejercicios, series, repeticiones y notas de motivación siempre disponibles en el celular del socio.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="gym-card">
+            <div class="icon-box"><i class="bi bi-apple"></i></div>
+            <h3 class="h5 fw-bold">Módulo de Nutricionista</h3>
+            <p class="text-muted small mb-0">
+              Planes alimentarios firmados por el profesional a cargo, vigencia definida, reglas prácticas de ajuste y detalle de comidas diarias.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="gym-card">
+            <div class="icon-box"><i class="bi bi-wallet2"></i></div>
+            <h3 class="h5 fw-bold">Cobros y Facilitación con Mercado Pago</h3>
+            <p class="text-muted small mb-0">
+              Mostrá los planes disponibles, días vigentes restantes y opción de adelantar cuota pagando con Mercado Pago o consultando directo por WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="gym-card">
+            <div class="icon-box"><i class="bi bi-sliders"></i></div>
+            <h3 class="h5 fw-bold">Gestión Completa desde Administrador</h3>
+            <p class="text-muted small mb-0">
+              Aunque esta web exhibe la vista de usuario, el sistema cuenta con gestión administrativa para controlar socios, planes, clases, rutinas, nutrición y estados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vista-socio" class="py-5 bg-white border-top border-bottom">
+    <div class="container py-3">
+      <div class="row align-items-end justify-content-between mb-4 g-3">
+        <div class="col-lg-8">
+          <div class="section-kicker">Vista desde usuario (capturas reales)</div>
+          <h2 class="section-title h2 mb-1">Así lo vive cada socio en su teléfono</h2>
+          <p class="text-muted mb-0">
+            Hacé clic en cualquier captura para verla en detalle y consultarnos cómo se configura desde el panel de administración.
+          </p>
+        </div>
+        <div class="col-lg-auto">
+          <span class="badge rounded-pill text-bg-light border px-3 py-2">
+            <i class="bi bi-info-circle me-1"></i> Incluye gestión desde administrador
+          </span>
+        </div>
+      </div>
+
+      <div id="screenshotsGrid" class="row g-4"></div>
+    </div>
+  </section>
+
+  <section id="personalizacion" class="py-5">
+    <div class="container py-3">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-6">
+          <div class="sim-box h-100">
+            <div class="section-kicker">Personalización de colores</div>
+            <h2 class="section-title h3 mb-2">Interfaz adaptable al estilo de cada socio o gimnasio</h2>
+            <p class="text-muted small mb-3">
+              Tal como en la sección <em>Color de la interfaz</em> de la app (Verde, Negro, Celeste, Violeta, Azul y Naranja), podés probar aquí mismo cómo cambia la identidad visual de esta página:
+            </p>
+
+            <div id="simulatorColorList" class="mb-3"></div>
+
+            <div class="sim-preview-banner d-flex align-items-center justify-content-between gap-3 mt-3">
+              <div>
+                <div class="small opacity-75">Color activo en esta web</div>
+                <div class="fw-bold fs-5 active-theme-name">Violeta</div>
+              </div>
+              <i class="bi bi-brush fs-2"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="sim-box h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="section-kicker">Calculador de socios</div>
+              <h2 class="section-title h3 mb-2">Calculá tu plan vigente según cantidad de socios</h2>
+              <p class="text-muted small mb-4">
+               
+              </p>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between align-items-center mb-2 gap-2">
+                  <label for="simSociosNumber" class="form-label fw-bold small mb-0">Cantidad de socios activos</label>
+                  <div class="input-group input-group-sm" style="width: 145px;">
+                    <input type="number" class="form-control fw-bold text-end" id="simSociosNumber" min="1" max="5000" value="180">
+                    <span class="input-group-text">socios</span>
+                  </div>
+                </div>
+                <input type="range" class="form-range" id="simSocios" min="1" max="1200" step="1" value="180">
+                <div class="d-flex justify-content-between small text-muted">
+                  <span>1</span>
+                  <span>300</span>
+                  <span>600</span>
+                  <span>900</span>
+                  <span>+900</span>
+                </div>
+              </div>
+
+              <div id="simPromoBanner" class="alert alert-light border small py-2 px-3 mb-3 text-secondary"></div>
+
+              <div id="simOverLimitAlert" class="alert alert-success small py-2 px-3 d-none mb-3"></div>
+
+              <div class="p-3 rounded-3 bg-light border mb-4">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="small text-muted">Plan correspondiente</div>
+                    <div class="fs-5 fw-bold" id="simPlanNombre" style="color:var(--gym-primary)">Medio</div>
+                    <div class="small text-muted" id="simPlanLimite">Cubre hasta 299 socios</div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="small text-muted">Precio vigente del plan</div>
+                    <div class="fs-5 fw-bold text-dark" id="simPlanPrecio">$59.999 / mes</div>
+                    <div class="small text-muted">Costo estimado: <strong id="simCostoPorSocio">$333 / socio</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a id="simWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp w-100 py-2">
+              <i class="bi bi-whatsapp me-2"></i> <span id="simWhatsappBtnText">Consultar plan por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="planes" class="py-5 bg-white border-top">
+    <div class="container py-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+        <div class="section-kicker">Planes y suscripciones</div>
+        <h2 class="section-title h2 mb-2">Planes claros para tu gimnasio</h2>
+        <p class="text-muted mb-0">
+          
+        </p>
+      </div>
+
+      <div id="plansContainer" class="row g-4 justify-content-center"></div>
+    </div>
+  </section>
+
+  <footer class="gym-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="brand-badge"><img class="brand-icon-img" src="assets/img/icon-512.png" alt="GymAsistencia"></span>
+            <span class="fs-5 fw-bold text-white">GymAsistencia</span>
+          </div>
+          <p class="small text-secondary mb-3">
+            Solución SaaS para gimnasios: reservas, check-in por QR, rutinas, nutricionista, cobros facilitados con Mercado Pago y gestión administrativa.
+          </p>
+          <a data-wa-link target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+            <i class="bi bi-whatsapp me-1"></i> WhatsApp: 11 2527-5189
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <h5 class="h6 text-white fw-bold mb-3">Secciones</h5>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="#soluciones">Soluciones</a></li>
+            <li><a href="#vista-socio">Vista Socio y Admin</a></li>
+            <li><a href="#personalizacion">Calculador y Colores</a></li>
+            <li><a href="#planes">Planes disponibles</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h5 class="h6 text-white fw-bold mb-3">Contacto directo</h5>
+          <p class="small text-secondary mb-2">
+            ¿Querés activar GymAsistencia en tu gimnasio o tenés más de 900 socios?
+          </p>
+          <p class="small mb-0">
+            <i class="bi bi-whatsapp text-success me-1"></i>
+            <a data-wa-link target="_blank" rel="noopener noreferrer">+54 9 11 2527-5189</a>
+          </p>
+        </div>
+      </div>
+      <div class="pt-3 d-flex flex-wrap justify-content-between align-items-center small text-secondary gap-2">
+        <span>© 2026 GymAsistencia. Todos los derechos reservados.</span>
+        <span>Web estática editable desde <code>config.js</code></span>
+      </div>
+    </div>
+  </footer>
+
+  <a data-wa-link target="_blank" rel="noopener noreferrer" class="wa-float" title="Consultar por WhatsApp al 1125275189" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <div class="modal fade" id="screenshotModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="modalShotTitle">Vista previa</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body text-center bg-light">
+          <img id="modalShotImg" src="" alt="" class="img-fluid rounded-3 shadow-sm mb-3" style="max-height: 65vh;" />
+          <p class="text-muted small mb-0 text-start" id="modalShotDesc"></p>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+          <a id="modalShotWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+            <i class="bi bi-whatsapp me-1"></i> Consultar por esta función
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
